@@ -1,0 +1,33 @@
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        int rollnumber;
+        String name;
+        float marks;
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter the Student rollnumber: ");
+        rollnumber = sc.nextInt();
+         sc.nextLine();
+
+        System.out.print("Enter the student name: ");
+        name = sc.nextLine();
+        
+
+        System.out.print("Enter the  Student marks");
+        marks = sc.nextFloat();
+
+        System.out.println("\nStudent Details");
+        System.out.println("Rollnumber: " + rollnumber);
+        System.out.println("Name: " + name);
+        System.out.println("Marks: " + marks);
+
+        if (marks >= 35) {
+            System.out.println("Result: Pass");
+        } else {
+            System.out.println("Result: Fail");
+        }
+
+        sc.close();
+    }
+}
